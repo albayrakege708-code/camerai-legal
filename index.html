@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Camerai — Darkroom Camera &amp; Instant Film Studio for iPhone</title>
+  <meta name="description" content="Camerai is an iPhone-first editorial darkroom camera and instant film print studio with optional opt-in Gemini composition analysis and strictly on-device storage." />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0d0d10;
+      --surface-elevated: #16161b;
+      --border: #26262e;
+      --text: #f5f5f7;
+      --muted: #a1a1aa;
+      --accent: #ffd60a;
+      --green: #32d74b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+    .lens-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #2b2d38, #0b0b0e 70%);
+      border: 2px solid var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lens-badge::after {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .hero {
+      padding: 44px 0 28px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 214, 10, 0.14);
+      border: 1px solid rgba(255, 214, 10, 0.45);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 660px;
+      margin: 0 0 28px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--text);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0a0b0f;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .status-dot {
+      color: var(--green);
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 52px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="lens-badge" aria-hidden="true"></span>
+        <span>Camerai</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="pill">iPhone Darkroom Studio</span>
+        <h1>The camera with an eye &mdash; built for tactile instant prints.</h1>
+        <p class="lead">
+          Camerai pairs an exact-aspect optical viewfinder, 60&nbsp;fps gyroscope framing lock,
+          and non-destructive instant film development with strict on-device privacy.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="privacy-policy.html">Read Privacy Policy</a>
+          <a class="btn" href="support.html">Help &amp; Support</a>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="Key Principles">
+        <article class="card">
+          <h2>On-Device Film Roll</h2>
+          <p>
+            Untouched originals and developed prints live exclusively inside Camerai&rsquo;s
+            sandboxed local app storage and your iPhone Photos library when you save them.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Hardware Keychain Vault</h2>
+          <p>
+            Optional Gemini API keys are stored in the iOS Keychain
+            (<code>AfterFirstUnlockThisDeviceOnly</code>) &mdash; never plaintext, never synced to iCloud.
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Explicit Cloud AI Opt-In</h2>
+          <p>
+            <span class="status-dot">&#9679;</span> Off by default. Composition scans run 100%
+            on-device unless you provide a key and explicitly enable Cloud AI Frame Analysis
+            (<code>store: false</code>).
+          </p>
+        </article>
+
+        <article class="card">
+          <h2>Zero Tracking</h2>
+          <p>
+            No third-party analytics SDKs, no advertising identifiers, no behavioral telemetry,
+            and no developer-operated image servers.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Camerai</span>
+      <span>
+        <a href="privacy-policy.html">Privacy Policy</a> &middot;
+        <a href="support.html">Support</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

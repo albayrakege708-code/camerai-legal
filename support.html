@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &mdash; Camerai</title>
+  <meta name="description" content="Support, FAQ, and troubleshooting for Camerai on iPhone." />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0d0d10;
+      --border: #26262e;
+      --text: #f5f5f7;
+      --muted: #a1a1aa;
+      --accent: #ffd60a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.85rem, 3.5vw, 2.4rem);
+      line-height: 1.2;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .faq {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .faq h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    .faq p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .faq p + p { margin-top: 8px; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Camerai</a>
+      <nav aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Support &amp; FAQ</h1>
+      <p class="subtitle">Help for Camerai on iPhone (portrait darkroom camera &amp; instant film studio).</p>
+
+      <article class="faq">
+        <h2>Camera or Photos access shows an error</h2>
+        <p>
+          Open iPhone <strong>Settings &rarr; Privacy &amp; Security &rarr; Camera</strong> (and
+          <strong>Photos</strong>) and allow access for Camerai, then tap <strong>Retry</strong>
+          in the viewfinder.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>How do I use on-device vs. Cloud AI framing?</h2>
+        <p>
+          Camerai works 100% offline out of the box. Tapping <strong>&#10024;</strong> analyzes the
+          current scene locally with zero network calls.
+        </p>
+        <p>
+          If you want Google Gemini cloud framing suggestions, open <strong>Camera Settings</strong>
+          (top-right menu), paste your personal Gemini API key, turn on <strong>Cloud AI Frame Analysis</strong>,
+          and tap <strong>Save Settings</strong>. To clear your key at any time, tap the clear button
+          inside the API key box and save.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>How do I re-edit or delete an instant print?</h2>
+        <p>
+          Tap the bottom-left Film Roll thumbnail to browse all saved prints. Tap any print to edit
+          its handwritten caption, save a framed copy to Photos, tap <strong>Re-develop</strong> to
+          adjust film looks/grain/frames non-destructively, or tap <strong>Delete</strong> to remove
+          both original and developed files from your device.
+        </p>
+      </article>
+
+      <article class="faq">
+        <h2>Need more help or want to report a bug?</h2>
+        <p>
+          Please open a support ticket with your iPhone model and iOS version on the
+          <a href="https://github.com/albayrakege708-code/camerai-legal/issues">Camerai Issue Tracker</a>.
+          You can also review our <a href="privacy-policy.html">Privacy Policy</a> at any time.
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Camerai</span>
+      <span>
+        <a href="index.html">Overview</a> &middot;
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
